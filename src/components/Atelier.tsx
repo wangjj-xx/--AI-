@@ -269,12 +269,12 @@ export default function Atelier() {
                            {item.brand}
                         </div>
                     </div>
-                    <div className="space-y-1.5 px-1">
+                    <div className="space-y-2 px-1">
                        <div className="flex items-center gap-1.5 text-[6px] font-black uppercase tracking-widest text-[#1A1A1A]/80">
                           <item.icon className="w-2.5 h-2.5 text-[#C5A059]" />
                           <span>{item.material}</span>
                        </div>
-                       <div className="flex items-center justify-between">
+                       <div className="flex items-center justify-between mb-1">
                           <div className="flex items-center gap-1 text-[5px] font-black uppercase tracking-tighter text-[#1A1A1A]/40 bg-stone-50 px-1 py-0.5 rounded border border-stone-100">
                              <Calendar className="w-2 h-2" />
                              <span>{item.season}</span>
@@ -283,6 +283,9 @@ export default function Atelier() {
                              <Check className="w-2 h-2 text-[#C5A059]" />
                           </div>
                        </div>
+                       <button className="w-full py-1.5 bg-[#1A1A1A] text-[#C5A059] text-[7px] font-black uppercase tracking-[0.1em] rounded-lg shadow-md hover:bg-black active:scale-95 transition-all">
+                          进行 DIY 搭配
+                       </button>
                     </div>
                   </div>
                 ))}
